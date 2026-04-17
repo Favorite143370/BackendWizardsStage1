@@ -1,0 +1,6 @@
+@BackendWizardsStage1_HostAddress = http://localhost:5251
+
+GET {{BackendWizardsStage1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
